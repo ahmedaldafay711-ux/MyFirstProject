@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>удбцкэ ЧсУцс ксь GitHub</title>
+</head>
+<body>
+    <h1>убЭШЧ Шпу нэ удбцкэ ЧсУцс!</h1>
+    <p>хаЧ удбцк ЪЬбэШэ сбнк ЧсуснЧЪ ксь GitHub.</p>
+</body>
+</html>
